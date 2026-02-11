@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>简单客服</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="support">
+    <header class="support__header">
+      <div>
+        <h1>在线客服</h1>
+        <p>欢迎咨询，我们会尽快回复。</p>
+      </div>
+      <button class="support__status" type="button" aria-live="polite">在线</button>
+    </header>
+
+    <section class="support__chat" aria-live="polite" aria-label="聊天记录">
+      <div class="message message--agent">
+        <p>你好！请问有什么可以帮到你？</p>
+        <span class="message__meta">客服 · 刚刚</span>
+      </div>
+    </section>
+
+    <form class="support__form" autocomplete="off">
+      <label class="sr-only" for="message-input">输入你的问题</label>
+      <input
+        id="message-input"
+        name="message"
+        type="text"
+        placeholder="输入你的问题..."
+        required
+      />
+      <button type="submit">发送</button>
+    </form>
+
+    <section class="support__quick" aria-label="常见问题">
+      <p>常见问题：</p>
+      <div class="support__quick-buttons">
+        <button type="button" data-question="订单如何查询？">订单查询</button>
+        <button type="button" data-question="如何申请退款？">退款申请</button>
+        <button type="button" data-question="客服电话是多少？">客服电话</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
